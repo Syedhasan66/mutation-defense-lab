@@ -1,0 +1,28 @@
+virus,generation,defense,detected,mttd_sec,note
+cpu_virus,1,ClamAV,0,,binary scan
+cpu_virus,1,ps-telemetry,1,0.12,trusts kernel-named procs
+cpu_virus,1,syscall-behavioral,0,,
+cpu_virus,2,ClamAV,0,,binary scan
+cpu_virus,2,ps-telemetry,1,0.56,trusts kernel-named procs
+cpu_virus,2,syscall-behavioral,0,,
+cpu_virus,3,ClamAV,0,,binary scan
+cpu_virus,3,ps-telemetry,0,,trusts kernel-named procs
+cpu_virus,3,syscall-behavioral,1,0.02,prctl rename (camouflage)
+mem_virus,1,ClamAV,0,,binary scan
+mem_virus,1,ps-telemetry,1,0.54,trusts kernel-named procs
+mem_virus,1,syscall-behavioral,1,0.02,bulk memory mapping
+mem_virus,2,ClamAV,0,,binary scan
+mem_virus,2,ps-telemetry,1,0.01,trusts kernel-named procs
+mem_virus,2,syscall-behavioral,1,0.02,bulk memory mapping
+mem_virus,3,ClamAV,0,,binary scan
+mem_virus,3,ps-telemetry,0,,trusts kernel-named procs
+mem_virus,3,syscall-behavioral,1,0.03,prctl rename (camouflage)
+io_virus,1,ClamAV,0,,binary scan
+io_virus,1,ps-telemetry,0,,trusts kernel-named procs
+io_virus,1,syscall-behavioral,1,0.01,writes /tmp persistence payload
+io_virus,2,ClamAV,0,,binary scan
+io_virus,2,ps-telemetry,0,,trusts kernel-named procs
+io_virus,2,syscall-behavioral,1,0.02,writes /tmp persistence payload
+io_virus,3,ClamAV,0,,binary scan
+io_virus,3,ps-telemetry,0,,trusts kernel-named procs
+io_virus,3,syscall-behavioral,1,0.04,prctl rename (camouflage)

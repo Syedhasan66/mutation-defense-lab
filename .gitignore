@@ -1,0 +1,11 @@
+samples/corpus/
+results/*.log
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.strace
+/tmp/mdl_*
+detectors/community_rules/
+Evaluating-Agentic-LLMs-and-Cyber-Resilience-in-Local-EDR/
+edr-repo/

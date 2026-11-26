@@ -1,0 +1,5 @@
+detector,detection_rate_%,false_positive_rate_%,avg_scan_time_sec
+ClamAV,80.0,0.0,10.4281
+maldet,0.0,0.0,0.1018
+YARA,40.0,0.0,0.011
+Behavioral(strace),100.0,0.0,0.1715
